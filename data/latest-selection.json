@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "status": "ready",
-  "generated_at": "2026-12-25T03:22:18+00:00",
+  "generated_at": "2026-12-25T17:25:04+00:00",
   "trading_date": "2026-12-24",
   "coverage": [
     "TPEx",
@@ -1371,12 +1371,12 @@
       "risk_reasons": "無明顯過熱",
       "ma20_bias": -2.3976819289265316,
       "rsi14": 32.4514988333885,
-      "vol_ratio": 0.4991762829834942,
-      "atr14": 3.1607134137834825,
-      "atr_pct": 3.54141558967337,
+      "vol_ratio": 0.4806789051166854,
+      "atr14": 3.1607131958007812,
+      "atr_pct": 3.541415345435049,
       "ma20": 91.44250030517578,
-      "stop_loss": 82.92857317243303,
-      "trail_trigger": 105.05356706891742,
+      "stop_loss": 82.92857360839844,
+      "trail_trigger": 105.0535659790039,
       "trade_type": "A",
       "break20": false,
       "break60": false,
@@ -1387,7 +1387,7 @@
       "inst_source": "TWSE T86",
       "inst_date": "2026-12-24",
       "history_date": "2026-12-24",
-      "source_history": "Yahoo Finance + 官方當日行情"
+      "source_history": "Yahoo Finance"
     },
     {
       "date": "2026-12-24",
